@@ -6,7 +6,6 @@ import {
   SiMysql, SiMongodb, SiPostgresql,
   SiOpenai, SiGit
 } from 'react-icons/si';
-import { TbApi } from 'react-icons/tb';
 import './Skills.css';
 import SectionParallax from './SectionParallax';
 
@@ -28,7 +27,6 @@ const skillCategories = [
       { name: 'React Native', icon: <SiReact />,     color: '#61DAFB' },
       { name: 'Node.js',      icon: <SiNodedotjs />, color: '#339933' },
       { name: 'Express.js',   icon: <SiExpress />,   color: '#cccccc' },
-      { name: 'REST API',     icon: <TbApi />,        color: '#00BCD4' },
     ],
   },
   {
